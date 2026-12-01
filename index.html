@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta http-equiv="refresh" content="0; url=Catanbordgenerator.html">
-    <title>Catan bordgenerator</title>
+    <title>Spellen & feestjes</title>
     <style>
         :root {
             --bg: #f6efe0;
@@ -13,6 +12,7 @@
             --line: #d8c9a8;
             --btn: #2b5d73;
             --btnink: #fff;
+            --party: #ff3d8b;
         }
         @media (prefers-color-scheme: dark) {
             :root {
@@ -29,7 +29,7 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            height: 100vh;
+            min-height: 100vh;
             margin: 0;
             background-color: var(--bg);
             color: var(--ink);
@@ -41,7 +41,7 @@
             border: 1px solid var(--line);
             padding: 2.5rem;
             border-radius: 10px;
-            max-width: 400px;
+            max-width: 440px;
             margin: 20px;
         }
         h1 {
@@ -49,30 +49,48 @@
             margin: 0 0 8px;
         }
         p {
-            margin: 0 0 16px;
+            margin: 0 0 20px;
             opacity: 0.85;
             font-size: 15px;
         }
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
         a {
-            display: inline-block;
-            margin-top: 0.5rem;
-            padding: 0.75rem 1.5rem;
+            display: block;
+            padding: 0.85rem 1.5rem;
             background-color: var(--btn);
             color: var(--btnink);
             text-decoration: none;
             border-radius: 8px;
             font-weight: bold;
+            font-size: 17px;
+        }
+        a.party {
+            background: linear-gradient(90deg, #ffb81c, var(--party));
+            color: #1a0f2e;
         }
         a:hover {
             opacity: 0.9;
+        }
+        a small {
+            display: block;
+            font-weight: normal;
+            font-size: 13px;
+            opacity: 0.85;
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>Catan bordgenerator</h1>
-        <p>Je wordt direct doorgestuurd naar het spelbord...</p>
-        <a href="Catanbordgenerator.html">Open de bordgenerator</a>
+        <h1>Kies je spel</h1>
+        <p>Waar heb je zin in?</p>
+        <div class="links">
+            <a href="Catanbordgenerator.html">🎲 Catan bordgenerator<small>Genereer een eerlijk spelbord</small></a>
+            <a class="party" href="crazy88.html">🍻 Crazy 88<small>Stratumseind-editie van Marit</small></a>
+        </div>
     </div>
 </body>
 </html>
